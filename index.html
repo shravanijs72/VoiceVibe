@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>VoiceVibe | Singing Courses</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f9f9f9;
+    }
+
+    /* Header */
+    header {
+      background: #6a1b9a;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(to right, #6a1b9a, #9c27b0);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h2 {
+      font-size: 40px;
+    }
+
+    /* Courses Section */
+    .courses {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .course-box {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 30px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      width: 260px;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .card h3 {
+      color: #6a1b9a;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    /* Footer */
+    footer {
+      background: #6a1b9a;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>VoiceVibe</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="login.html">Contact</a>
+     <a href="contact.html">Login</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Our Singing Courses</h2>
+  <p>Learn from expert vocal trainers</p>
+</section>
+
+<section class="courses" id="courses">
+  <h2>Available Courses</h2>
+
+  <div class="course-box">
+
+    <!-- Classical Singing -->
+    <div class="card">
+      <h3>Classical Singing</h3>
+      <p>
+        Learn Indian classical music with proper ragas,
+        sur control, voice training and breathing techniques.
+      </p>
+    </div>
+
+    <!-- Western Singing -->
+    <div class="card">
+      <h3>Western Singing</h3>
+      <p>
+        Improve pitch, vocal range and performance
+        using western music styles and modern techniques.
+      </p>
+    </div>
+
+    <!-- Bollywood Singing -->
+    <div class="card">
+      <h3>Bollywood Singing</h3>
+      <p>
+        Train your voice for Bollywood songs,
+        expressions, stage confidence and performance skills.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2025 VoiceVibe Singing Academy
+</footer>
+
+</body>
+</html>
